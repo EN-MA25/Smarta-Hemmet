@@ -11,7 +11,7 @@ import SwiftUI
 struct Smarta_HemmetApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HouseView()
         }
     }
 }
